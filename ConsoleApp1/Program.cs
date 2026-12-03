@@ -1,4 +1,23 @@
-﻿
+﻿// String text = "";
+
+// while (!int.TryParse(text, out int number))
+
+// {
+//     Console.WriteLine("Enter a number:");
+//     text = Console.ReadLine();
+// }
+
+// for(int i = 0; i < 5; i++)
+// {
+//     Console.WriteLine("Enter a Password:");
+//     int number = int.Parse(Console.ReadLine());
+
+//     if (number > 5)
+//     {
+//         Console.WriteLine("Higher den 5!");
+//     }
+// }
+
 // Console.WriteLine("Enter a number:");
 // String text = Console.ReadLine();
 
